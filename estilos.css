@@ -1,0 +1,33 @@
+/* Selectores por clase */
+.titulo {
+    color: #336699;
+    text-align: center;
+    font-size: 2em;
+}
+
+.parrafo {
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 1em auto;
+    width: 80%;
+}
+
+.contenedor {
+    background-color: #f2f2f2;
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+/* Selectores por ID */
+#principal {
+    background-color: #e6f0ff;
+}
+
+#foto {
+    display: block;
+    margin: 20px auto;
+    width: 200px;
+    border-radius: 50%;
+}
